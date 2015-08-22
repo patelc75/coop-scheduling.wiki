@@ -6,12 +6,15 @@
 1. [Half groups (this will be treated as 2 different specials to keep things simple)](https://github.com/patelc75/coop-scheduling/issues/11)
 1. [Max 2 specials per day](https://github.com/patelc75/coop-scheduling/issues/10)
 
+**Rules maybe get done**
+
+1. Force morning + afternoon split for classes with 2+ specials (which would be a all of them, I presume)
+
 **Rules I can not get done before semester starts**
 
 1. Alternating weeks (Unfortunately support alternating weeks is just not going to work out in enough time)
 1. Shared classrooms (science and gardening for example)
 1. Minimize gaps in schedule (eg. 15 minute gaps)
-1. Force morning + afternoon split for classes with 2+ specials (which would be a all of them, I presume)
 
 **What we will need to make this work:**
 
