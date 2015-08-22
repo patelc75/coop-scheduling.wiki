@@ -19,6 +19,4 @@
 **What we will need to make this work:**
 
 1. In the attached specials.json file, add a line for "classes" indicating which classes should get the special
-1. Plan a time to meet 1-2 hours next week (Tues Aug 18)
-1. Plan a time to meet 2-3 hours on Sat or Sun morning (Aug 22 or Aug 23)
 1. Even if the software isn't perfect, I can help manually put together the schedule
