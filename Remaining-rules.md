@@ -2,9 +2,9 @@
 
 1. Start time (9:30am) + End time (3:30pm)
 1. 5 minute padding for transitions
-1. Support for Spanish (5 days a week)
-1. Max 2 specials per day
-1. Half groups (this will be treated as 2 different specials to keep things simple)
+1. [Support for Spanish (5 days a week)](https://github.com/patelc75/coop-scheduling/issues/2)
+1. [Half groups (this will be treated as 2 different specials to keep things simple)](https://github.com/patelc75/coop-scheduling/issues/11)
+1. [Max 2 specials per day](https://github.com/patelc75/coop-scheduling/issues/10)
 
 **Rules I can not get done before semester starts**
 
